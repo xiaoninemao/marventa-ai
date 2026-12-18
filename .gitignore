@@ -12,6 +12,7 @@ dist/
 build/
 *.tsbuildinfo
 next-env.d.ts
+*.zip
 
 # Secrets and local configuration
 .env
